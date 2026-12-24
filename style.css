@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;background:#faf6ee;color:#3a3226;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+a{color:#7a4a21}
+header,footer{max-width:1100px;margin:0 auto;padding:24px 20px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid #e3d7c3}
+.brand{font-size:28px;font-weight:bold;color:#3a3226;text-decoration:none}
+nav a{margin-left:18px;text-decoration:none}
+.badge{display:inline-block;background:#3a3226;color:#faf6ee;padding:3px 10px;border-radius:3px;font-size:12px;letter-spacing:2px}
+main{max-width:1100px;margin:0 auto;padding:20px}
+h1{font-size:36px;line-height:1.25;margin:18px 0 10px}
+h2{margin-top:40px}
+.hero{text-align:center;padding:30px 10px 10px}
+.free-banner{background:#efe3cb;border:1px solid #d8c49a;border-radius:8px;padding:20px;text-align:center;margin:24px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px;margin:24px 0}
+.card{background:#fffdf7;border:1px solid #e3d7c3;border-radius:8px;overflow:hidden}
+.card img{width:100%;height:auto;display:block}
+.card .body{padding:14px 16px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card h3 a{color:#3a3226;text-decoration:none}
+.meta{color:#7c6f5a;font-size:14px;margin:4px 0}
+.price{font-weight:bold;font-size:18px}
+.btn{display:inline-block;background:#7a4a21;color:#fff;padding:12px 26px;border-radius:6px;text-decoration:none;font-size:17px;margin:10px 8px 10px 0}
+.btn.secondary{background:#fffdf7;color:#7a4a21;border:1px solid #7a4a21}
+.product-img{width:100%;max-width:1000px;height:auto;border:1px solid #e3d7c3;border-radius:8px;margin:14px 0}
+footer{border-top:1px solid #e3d7c3;color:#7c6f5a;font-size:14px;text-align:center}
+ul.facts{padding-left:20px}
